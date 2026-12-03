@@ -1,0 +1,8 @@
+Origin: FileCat
+Label: FileCat
+Archive: trixie
+Suite: trixie
+Codename: trixie
+Architecture: amd64
+Component: main
+Acquire-By-Hash: yes

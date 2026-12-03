@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://benny-cz.github.io/filecat-apt/
+Suites: trixie
+Components: main
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/filecat-archive-keyring.gpg
