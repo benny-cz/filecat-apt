@@ -1,0 +1,21 @@
+Package: filecat
+Priority: optional
+Section: utils
+Installed-Size: 188380
+Maintainer: FileCat contributors <filecat@users.noreply.github.com>
+Architecture: amd64
+Version: 1.0.0
+Depends: libc6, libgcc-s1, libstdc++6, libssl3 | libssl1.1, libicu78 | libicu76 | libicu74 | libicu72 | libicu71 | libicu70 | libicu67, libfontconfig1, libx11-6, libice6, libsm6
+Recommends: xdg-utils, libsecret-1-0, apparmor, libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37
+Filename: pool/main/f/filecat/filecat_1.0.0_amd64.deb
+Size: 68829898
+MD5sum: 72b361a93b04967b03c62a473b42bf64
+SHA1: 340ea4ac75578b188ce63a9a9771b65d64bc7ca4
+SHA256: 1b38ebe3ab9a3c5bf144fe53e0423816ee1d50c4cd4094b20b2c74091f8669d3
+SHA512: b0cf15982af3fe7a529b549aa3afeeb455e63da130138813f1d8992647b905145139aab48c4dee55f813a27d01ab9fba429b08247a543d0366d797a7a35483c3
+Description: Keyboard-first two-panel file manager
+ FileCat is a two-panel file manager in the tradition of Altap Salamander, Total
+ Commander, and FAR Manager: keyboard-first work with folders, archives, and
+ SFTP and FTP servers, with previews and guarded operations.
+Homepage: https://github.com/benny-cz/FileCat
+

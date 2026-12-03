@@ -1,0 +1,7 @@
+Origin: FileCat
+Label: FileCat
+Archive: noble
+Suite: noble
+Architecture: amd64
+Component: main
+Acquire-By-Hash: yes
